@@ -7,6 +7,12 @@ Telegram-бот с поддержкой **GigaChat** и **YandexGPT** — каж
 
 ---
 
+![Скриншот бота](screenshot/screenshot.png)
+
+▶️ [Смотреть демо (MP4)](screenshot/demo.mp4)
+
+---
+
 ## Возможности
 
 - **7 моделей от 2 провайдеров** — GigaChat-2, GigaChat-2-Pro, GigaChat-2-Max, GigaChat-3-Ultra, YandexGPT 5.1, YandexGPT 5 Pro, Alice AI LLM
