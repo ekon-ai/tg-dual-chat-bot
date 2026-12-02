@@ -7,6 +7,12 @@ Built with [aiogram 3](https://docs.aiogram.dev/en/latest/) and [`uv`](https://d
 
 ---
 
+![Bot screenshot](screenshot/screenshot.png)
+
+▶️ [Watch demo (MP4)](screenshot/demo.mp4)
+
+---
+
 ## Features
 
 - **7 models across 2 providers** — GigaChat-2, GigaChat-2-Pro, GigaChat-2-Max, GigaChat-3-Ultra, YandexGPT 5.1, YandexGPT 5 Pro, Alice AI LLM
